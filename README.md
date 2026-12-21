@@ -101,8 +101,8 @@ data-analyzer-transformer/
 │
 ├── 🐍 main.py              # Main Python script containing all program logic
 ├── 📄 README.md            # Colorful project documentation
-└── 📂 screenshots/
-    └── 🖼️ output.png       # Terminal output screenshot (add your image here)
+└──  🖼️ output.png       # Terminal output screenshot (add your image here)
+    
 ```
 
 ---
