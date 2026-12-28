@@ -113,6 +113,5 @@ The **Data Analyzer and Transformer Program** is a vibrant, hands-on demonstrati
 
 <div align="center">
 
-### ⭐ *If you found this project helpful, don't forget to give it a star!* ⭐
 
 </div>
