@@ -20,9 +20,9 @@ The **Data Analyzer and Transformer Program** is a command-line Python applicati
 
 ## 🖼️ Output Image
 
-> 💡 *Replace the placeholder path below with a screenshot of your actual terminal output.*
+> 
 
-Program output = (https://github.com/viranivedant2/Project-4/blob/main/output.png)
+💡 Program output = (https://github.com/viranivedant2/Project-4/blob/main/output.png)
 
 ---
 
