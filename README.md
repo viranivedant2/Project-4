@@ -22,7 +22,7 @@ The **Data Analyzer and Transformer Program** is a command-line Python applicati
 
 > 💡 *Replace the placeholder path below with a screenshot of your actual terminal output.*
 
-Program output = (output.png)
+Program output = ()
 
 ---
 
